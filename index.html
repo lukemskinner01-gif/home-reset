@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Home Reset</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="A calm, simple household dashboard.">
+  <meta name="theme-color" content="#26402f">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Home Reset">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="statusbar" aria-hidden="true"></div>
+  <main id="view"></main>
+
+  <nav aria-label="Main">
+    <button data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M8.8 14.2l2.3 2.3 4.2-4.4"/></svg>Today</button>
+    <button data-tab="week"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.5h16M8.5 3.5V8M15.5 3.5V8"/></svg>This Week</button>
+    <button data-tab="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v5H5zM19 6.5h2v5h-9V14M10.5 14h3v6.5h-3z"/></svg>Honey-Do</button>
+    <button data-tab="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5l1.5 1.5L8 5M4 12.5L5.500 14 8 11M4 18.500L5.500 20 8 17M11.500 6.500H20M11.500 12.500H20M11.500 18.500H20"/></svg>Progress</button>
+  </nav>
+
+  <div id="toast" role="status"></div>
+  <dialog id="editor" aria-label="Project" tabindex="-1"></dialog>
+  <noscript>Home Reset needs JavaScript turned on.</noscript>
+
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+  <script src="pwa.js"></script>
+</body>
+</html>
